@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>SMK NajwaAruby</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+scroll-behavior:smooth;
+}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://picsum.photos/1200/700');
+background-size:cover;
+height:100vh;
+color:white;
+display:flex;
+align-items:center;
+}
+
+.card:hover{
+transform:scale(1.05);
+transition:.3s;
+}
+
+footer{
+background:#222;
+color:white;
+padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">SMK HB</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+<li class="nav-item"><a class="nav-link" href="#jurusan">Jurusan</a></li>
+<li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+<div class="container text-center">
+<h1>Selamat Datang di SMK NajwaAruby</h1>
+<p>Sekolah Unggul Berbasis Teknologi</p>
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#daftar">Daftar Sekarang</button>
+</div>
+</section>
+
+<!-- Profil -->
+<section class="container my-5" id="profil">
+<h2 class="text-center mb-4">Profil Sekolah</h2>
+<p class="text-center">
+SMK NajwaAruby adalah sekolah yang berfokus pada pendidikan teknologi dan karakter.
+</p>
+</section>
+
+<!-- Jurusan -->
+<section class="container my-5" id="jurusan">
+<h2 class="text-center mb-4">Jurusan</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="card p-3">
+<h4>RPL</h4>
+<p>Rekayasa Perangkat Lunak</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-3">
+<h4>TKJ</h4>
+<p>Teknik Komputer & Jaringan</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-3">
+<h4>MM</h4>
+<p>Multimedia</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Kontak -->
+<section class="container my-5" id="kontak">
+<h2 class="text-center">Kontak Kami</h2>
+
+<form onsubmit="kirimPesan(); return false;" class="w-50 mx-auto">
+
+<input class="form-control mb-2" id="nama" placeholder="Nama">
+
+<textarea class="form-control mb-2" id="pesan" placeholder="Pesan"></textarea>
+
+<button class="btn btn-success w-100">Kirim</button>
+
+</form>
+
+<p class="text-center mt-3" id="hasil"></p>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+© 2026 SMK NajwaAruby
+</footer>
+
+<!-- Modal -->
+<div class="modal fade" id="daftar">
+<div class="modal-dialog">
+<div class="modal-content p-3">
+<h4>Pendaftaran</h4>
+<p>Silakan datang langsung ke sekolah.</p>
+<button class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+</div>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function kirimPesan(){
+let nama=document.getElementById("nama").value;
+document.getElementById("hasil").innerHTML="Terima kasih "+nama+" pesan kamu sudah terkirim!";
+}
+</script>
+
+</body>
+</html>
